@@ -7,4 +7,4 @@ Welcome to the Enhanced Minecraft Mod wiki! here you will discover all the miste
 ***
 ## New Materials
 * Items
-* 
+* [Tiers](https://github.com/MarMar1134/Enhanced-Minecraft-Mod.wiki.git)
