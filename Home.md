@@ -4,6 +4,7 @@ Welcome to the Enhanced Minecraft Mod wiki! here you will discover all the miste
 ## New Mecanics
  * [Ore Alloying](https://github.com/MarMar1134/Enhanced-Minecraft-Mod.wiki.git)
 * [Gem Polishing](https://github.com/MarMar1134/Enhanced-Minecraft-Mod.wiki.git)
+* [New crops](https://github.com/MarMar1134/Enhanced_Minecraft_Mod.wiki.git)
 ***
 ## New Materials
 * Items
