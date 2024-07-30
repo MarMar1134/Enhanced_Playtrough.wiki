@@ -8,4 +8,5 @@ Welcome to the Enhanced Minecraft Mod wiki! here you will discover all the miste
 ***
 ## New Materials
 * Items
+* Ores
 * [Tiers](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-gears)
