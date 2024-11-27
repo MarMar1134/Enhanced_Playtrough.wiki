@@ -2,6 +2,7 @@
 Welcome to the Enhanced Minecraft Mod wiki! here you will discover all the misteries of the Enhanced Minecraft Mod and all the descriptions of the items and capavilities that provides.
 ***
 ## New Mecanics
+* [Basic Smelting](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Basic-Smelting)
  * [Ore Alloying](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Gem-Polishing)
 * [Gem Polishing](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Ore-Alloying)
 * [New crops](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-Crops)
