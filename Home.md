@@ -3,8 +3,8 @@ Welcome to the Enhanced Playthrough wiki! here you will discover all the misteri
 ***
 ## New Mecanics
 * [Basic Smelting](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Basic-Smelting)
- * [Ore Alloying](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Gem-Polishing)
-* [Gem Polishing](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Ore-Alloying)
+ * [Ore Alloying](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Ore-Alloying)
+* [Gem Polishing](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Gem-Polishing)
 * [New crops](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-Crops)
 * [Item Grinding](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Item-Grinding)
 ***
