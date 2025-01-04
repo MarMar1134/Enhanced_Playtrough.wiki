@@ -1,5 +1,5 @@
-# Enhanced Minecraft Wiki
-Welcome to the Enhanced Minecraft Mod wiki! here you will discover all the misteries of the Enhanced Minecraft Mod and all the descriptions of the items and capavilities that provides.
+# Enhanced Playthrough Wiki
+Welcome to the Enhanced Playthrough wiki! here you will discover all the misteries of the Enhanced Playthrough Mod and all the descriptions of the items and capavilities that provides.
 ***
 ## New Mecanics
 * [Basic Smelting](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Basic-Smelting)
