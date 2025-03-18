@@ -10,5 +10,5 @@ Welcome to the Enhanced Playthrough wiki! here you will discover all the misteri
 ***
 ## New Materials
 * Items
-* [Ores](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Enhanced-ores)
+* [Ores](https://github.com/MarMar1134/Enhanced_Playtrough_Mod/wiki/New-ores)
 * [Tiers](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-gears)
