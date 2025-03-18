@@ -8,9 +8,9 @@ Of course! I will say that is now elemental to progress through the mod and the 
 There are two types of ore alloying: _**Basic alloying**_ and _**advanced alloying**_.
 
 ### Basic Alloying recipes
-![adobe_alloy_furnace](https://github.com/user-attachments/assets/cd2b0d99-c8cc-4f7c-aa39-10248d9f5cb5)
+![2025-03-18_14 56 21](https://github.com/user-attachments/assets/c496160a-2d7c-48d4-965a-30c52c9b36e9)
 * **Basic Alloying** is made in the _Adobe Alloy Furnace_ and lets the player obtain raw materials like _Raw Steel_ or _Raw Bronze_.
 
 ### Advanced Alloying recipes
-![advanced_alloy_furnace](https://github.com/user-attachments/assets/492afe0c-7b11-4202-be1d-ad72e575d481)
+![2025-03-18_14 57 31](https://github.com/user-attachments/assets/dba7e27d-67ae-454b-9b82-bacf1649e7a1)
 * **Advanced Alloying** is made in the _Advanced Alloy Furnace_ and lets the player make harder materials, like _Reinforced Diamond_ and _Rose Gold_.
