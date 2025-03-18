@@ -56,7 +56,7 @@ like _Sapphires_, Rubies are used in the new _Trading system_, acting like a _**
 ### _Natural generation of Rubi_
 ![Rubi](https://github.com/user-attachments/assets/37ff39e8-5911-46d7-bc38-a87a58b550ba)
 ***
-### > Booth Sapphire and Rubi are founded on all the **_Jungle_** biomes of minecraft, as well on the _Lush caves_.
+### > Booth Sapphire and Rubi can be found on all the **_Jungle_** biomes of minecraft, as well as in the _Lush caves_.
 ***
 ## _**Nether Garnet Ore**_
 This gem is exclusive of _The Nether realm_, and has unique trades with some _Villagers_. Garnet generates all along the Nether between y=0 and y=64.
