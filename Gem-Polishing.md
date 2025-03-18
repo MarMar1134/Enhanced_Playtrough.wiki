@@ -1,11 +1,13 @@
 > ## What is gem polishing?
-Gem Polishing is a new feature that provides the player the capacity to polish the varius gems thar appears in the world, things like _emeralds_, _diamonds_ and the new _**rubies**_ and _**sapphires**_ spawn impure and unpolished and needs extra work to use them.
+Gem Polishing is a new feature that provides the player the capacity to polish the gems that appear in the world, given raw and on an impure state to the player.
+***
+
 > ## How can i polish a gem?
 You have to craft or find a _gem polisher table_ and craft a _polisher tool_ to provide him uses. When you have everything, only open the menu and put the tool in the first slot and the unpolished gem in the second slot. After a few seconds, the polished gem will appear in the third slot ready to use.
-
-### _Example of a gem being polished_
-![Gem polisher GUI](https://github.com/user-attachments/assets/29fac16b-471b-43db-b5f3-bdbb212b60c3)
+***
 
 > ## Is it usefull gem polishing?
 Of course! the _polished gems_ can be traded to villagers for useful items such as diamond gear and extra foods.
 
+![2025-03-18_14 53 56](https://github.com/user-attachments/assets/356616a8-d820-4337-b120-74fc52505e71)
+_An emerand being polished_
