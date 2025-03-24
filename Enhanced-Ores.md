@@ -1,9 +1,9 @@
 # **Welcome to the _Enhanced Ores_ page!**
-Here you´ll find a quick tutorial about all the new minerals and ores that adds the _Enhanced Playtrhough Mod_, his functionalities and caracteristics.
+Here you will find a quick tutorial about all the new minerals and ores that adds the _**Enhanced Playtrhough**_ mod, his functionalities and caracteristics.
 ***
 
 > ## _**Sulfur ore**_
-You can call it **_Sulfur_** or **_Brimstone_**, but the case is that on the _**Enhanced Playthrough**_ proyect this material exists and is fundamental on _Explosives_ production. **_Sulfur_** is a common material both on the _Overworld_ and _The Nether_, and his unique use is the crafting of _Gunpowder_ along with _Charcoal_.
+You can call it **_Sulfur_** or **_Brimstone_**, but the case is that on the _**Enhanced Playthrough**_ mod this material exists and is fundamental on _Explosives_ production. **_Sulfur_** is a common material both on the _Overworld_ and _The Nether_, and his unique use is the crafting of _Gunpowder_ along with _Charcoal_.
 
 ![deepslate_sulfur_ore](https://github.com/user-attachments/assets/a6b18778-7fde-464a-a688-dd67d3be8bb8)
 **_Natural generation of Sulfur_**
