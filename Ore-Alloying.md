@@ -13,7 +13,7 @@ There are two types of ore alloying: _Basic alloying_ and Blast Alloying_.
 
 * ### Basic Alloy recipes
 ![2025-03-18_14 56 21](https://github.com/user-attachments/assets/c496160a-2d7c-48d4-965a-30c52c9b36e9)
-_Basic Alloying_ is made on the _**Adobe Alloy Furnace**_ and allows the player to get materials like **_Brass_** or **_Steel_**.
+_Basic Alloying_ is made on the _**Bricks Alloy Furnace**_ and allows the player to get materials like **_Brass_** or **_Steel_**.
 
 * ### Blast Alloy recipes
 ![2025-03-18_14 57 31](https://github.com/user-attachments/assets/dba7e27d-67ae-454b-9b82-bacf1649e7a1)
