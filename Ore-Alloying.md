@@ -9,8 +9,8 @@ There are two types of ore alloying: _**Basic alloying**_ and _**advanced alloyi
 
 * ### Basic Alloy recipes
 ![2025-03-18_14 56 21](https://github.com/user-attachments/assets/c496160a-2d7c-48d4-965a-30c52c9b36e9)
-* **Basic Alloying** is made in the _Adobe Alloy Furnace_ and lets the player obtain raw materials like _Steel_ or _Bronze_.
+**Basic Alloying** is made in the _Adobe Alloy Furnace_ and lets the player obtain raw materials like _Steel_ or _Bronze_.
 
 * ### Blast Alloy recipes
 ![2025-03-18_14 57 31](https://github.com/user-attachments/assets/dba7e27d-67ae-454b-9b82-bacf1649e7a1)
-* **Blast Alloying** is made in the _Advanced Alloy Furnace_ and lets the player make harder materials, like _Bronzium_ and _Rose Gold_.
+**Blast Alloying** is made in the _Advanced Alloy Furnace_ and lets the player make harder materials, like _Bronzium_ and _Rose Gold_.
