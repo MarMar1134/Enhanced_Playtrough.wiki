@@ -1,5 +1,5 @@
 # Welcome to the new gears page!
-Here you'll discover all the new equipment that the Enhanced Minecraft Mod provides you, including all his propieties, beneficts and conflicts.
+Here you' will discover all the new equipment that the _Enhanced Playthrough_ mod provides you, including all his propieties, beneficts and disadvantages.
 ***
 
 > ## Silver Gear
