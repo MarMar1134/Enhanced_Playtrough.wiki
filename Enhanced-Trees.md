@@ -1,4 +1,4 @@
-## Welcome to the Enhanced trees page!
+# Welcome to the Enhanced trees page!
 Here, you will find information about the new trees added to the mod, his generation and his utilities.
 First, you need to know that there are 5 new trees on the game, but some of them share wood-type for coherency and resource saving.
 Now, let´s start with the trees
