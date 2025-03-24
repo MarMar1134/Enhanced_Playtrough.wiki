@@ -1,3 +1,7 @@
+# Welcome to the Item Grinding page!
+Here, you will find all the information related to the _Item Grind_ mechanic, including his uses and some recipes.
+***
+
 > ## What is Item Grinding?
 Item Grinding is a new mechanic in the Enhanced Playthrough Mod. Lets the player convert materials more effectively. Currently there are only a few grinding recipes, but all of them are useful and renewables.
 ***
