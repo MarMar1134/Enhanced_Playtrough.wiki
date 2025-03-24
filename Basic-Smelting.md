@@ -3,7 +3,7 @@ Here, you will find all the information related to the _Basic Smelting_ mechanic
 ***
 
 > ## What is Basic Smelting?
-Basic smelting is a new _recipe type_ added in the mod. Is used to smelt and cook primordial components that doesn´t require a great heat source.
+_Basic smelting_ recipes are a new mechanic added to the mod. Is used to smelt and cook primordial components that doesn´t require a great heat source.
 ***
 
 > ## Caracteristics of basic smelting
