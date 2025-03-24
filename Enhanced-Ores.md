@@ -59,7 +59,7 @@ like _**Sapphires**_, _**Rubies**_ are used in the new _Trading system_, acting 
 ![deepslate_ruby_ore](https://github.com/user-attachments/assets/39ed03cf-dad6-4374-a1d9-fab28bd675f1)
 _**Natural generation of Ruby**_
 
-### > Booth Sapphire and Rubi can be found on all the _Jungle_ biomes of minecraft, as well as in the _Lush caves_.
+### Both Sapphire and Rubi can be found on all the _Jungle_ biomes of minecraft, as well as in the _Lush caves_.
 ***
 
 > ## _**Nether Garnet Ore**_
