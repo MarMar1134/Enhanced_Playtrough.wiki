@@ -24,7 +24,7 @@ _**A lemon tree, acid as you like**_
 ![lime_tree](https://github.com/user-attachments/assets/5902673b-e502-4d9e-8109-40e6b711c086)
 _**A lime tree, with a sheep by his side**_
 
-Lemon leaves gives **_lemons _** and _**lemon saplings**_, and Lime leaves gives **_Limes_** and _**lime saplings**_ (who could have guessed that). Also, they both gives the _**lemon wood set**_ (name is subject of changes).
+Lemon leaves gives **_lemons_** and _**lemon saplings**_, and Lime leaves gives **_Limes_** and _**lime saplings**_ (who could have guessed that). Also, they both gives the _**lemon wood set**_ (name is subject of changes).
 ***
  ### _Orange tree_
 Orange tree, as sweet as she is, is generated on Flower forests, giving authenticity to the biome (if it needed more) and the tree.
