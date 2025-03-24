@@ -32,7 +32,7 @@ Orange tree, as sweet as she is, is generated on Flower forests, giving authenti
 ![orange_tree](https://github.com/user-attachments/assets/71013571-3a38-465b-9c46-172976529027)
 _**An orange tree with her flower friends**_
 
-As usual, orange leaves drops _**oranges** _ and **_orange saplings_** and the tree itself gives the _**orange wood set**_.
+As usual, orange leaves drops _**oranges**_ and **_orange saplings_** and the tree itself gives the _**orange wood set**_.
 ***
 
 ### _Walnut tree_
