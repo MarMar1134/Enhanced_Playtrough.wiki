@@ -40,26 +40,24 @@ On the **_Enhanced Playtrhough_** proyect, **_copper_** has a new and renovated 
 
 > ## _**Silver Ore**_
 _**Silver**_ acts like _**gold**_ in most cases, with a bit more durability than _base gold gear_ (exactly the double). However, gives _Haste_ to the player when full armor is equipped, and can be alloyed with _**gold**_ to make _**Green gold**_.
-_**Silver**_ can be found in all the Minecraft world, with the same generation parameters of _gold ores_ (including bonus ores on the Badlands).
+_**Silver**_ can be found in all the Minecraft world, with the same generation parameters of _gold ores_ (including bonus ores on the _Badlands_).
 
 ![silver_ore](https://github.com/user-attachments/assets/9409a007-e6d6-4efd-8d9f-d1ab60dcd9d0)
 **_Natural generation of Silver_**
 ***
 
 > ## **_Sapphire Ore_**
-_**Sapphire**_ is used in the new _Trading system_ that provides the mod. Acts like a **_Mid value_** coin, higher than _**Emeralds**_ and lower than _**Rubies**_, giving the player _mid-game_ trades.
+_**Sapphire**_ is used in the new _Trading system_ that provides the mod. Acts like a **_Mid value_** coin, higher than _**Emeralds**_ and lower than _**Rubies**_, giving the player _mid-game_ trades. Sapphires are generated on _Jungles_ and _Lush caves_, between y=-40 and y=120.
 
 ![sapphire_ore](https://github.com/user-attachments/assets/1c94cc6c-e607-4c2c-9b14-5dfc2f0c9b23)
 _**Natural generation of Sapphire**_
 ***
 
 > ## _**Ruby Ore**_
-like _**Sapphires**_, _**Rubies**_ are used in the new _Trading system_, acting like a _**High value**_ coin, after _**Emeralds**_ and _**Sapphires**_. When used in trading, is considered a _late-game_ trade coin, so naturally provides the best items that a villager can sell.
+like _**Sapphires**_, _**Rubies**_ are used in the new _Trading system_, acting like a _**High value**_ coin, after _**Emeralds**_ and _**Sapphires**_. When used in trading, is considered a _late-game_ trade coin, so naturally provides the best items that a villager can sell. Rubies are generated on _Jungles_ and _Lush caves_, between y=-40 and y=120.
 
 ![deepslate_ruby_ore](https://github.com/user-attachments/assets/39ed03cf-dad6-4374-a1d9-fab28bd675f1)
 _**Natural generation of Ruby**_
-
-### Both Sapphire and Rubi can be found on all the _Jungle_ biomes of minecraft, as well as in the _Lush caves_.
 ***
 
 > ## _**Nether Garnet Ore**_
