@@ -68,8 +68,8 @@ _**Natural generation of Nether Garnet**_
 ***
 
 > ## _**Cobalt ore**_
-Cobalt is a new mid-game material mostly found on deepslate level. You need, at least, steel tools to get it and drops one Cobalt per ore.
-It can be found both in stone and deepslate variants, and his generation rate is between y=10 and y=-64.
+_**Cobalt**_ is a new mid-game material mostly found on deepslate level. You need, at least, _steel tools_ to get it and drops one _**Cobalt**_ per ore.
+It can be found both in _stone_ and _deepslate_ variants, and his generation rate is between y=10 and y=-64.
 
 ![deepslate_cobalt_ore](https://github.com/user-attachments/assets/4ca52788-3a3e-478b-99bb-bd2ce090dc84)
 _**Natural generation of Cobalt**_
