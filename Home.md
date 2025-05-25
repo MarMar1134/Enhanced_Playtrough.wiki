@@ -13,6 +13,6 @@ Welcome to the _**Enhanced Playthrough Wiki**_! Here, you will discover all the 
 
 > ## New Materials
 * Items
-* [Ores](https://github.com/MarMar1134/Enhanced_Playtrough_Mod/wiki/New-ores)
+* [Ores](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Enhanced-Ores)
 * [Tiers](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-gears)
 * [Trees](https://github.com/MarMar1134/Enhanced_Playtrough_Mod/wiki/Enhanced-Trees)
