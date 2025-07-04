@@ -9,6 +9,7 @@ Welcome to the _**Enhanced Playthrough Wiki**_! Here, you will discover all the 
 * [Gem Polishing](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Gem-Polishing)
 * [New crops](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/New-Crops)
 * [Item Grinding](https://github.com/MarMar1134/Enhanced_Minecraft_Mod/wiki/Item-Grinding)
+* [Aluminum upgrade system](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Aluminum-upgrades)
 ***
 
 > ## New Materials
