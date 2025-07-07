@@ -1,0 +1,1 @@
+* [The start of the journey](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/The-start-of-the-journey)
