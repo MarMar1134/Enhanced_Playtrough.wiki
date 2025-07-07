@@ -29,3 +29,7 @@ With ![mud](https://github.com/user-attachments/assets/04e66860-0e5d-4647-8eea-7
 With ![packed_mud](https://github.com/user-attachments/assets/1052a086-04c2-43a1-a45d-a255ba95fab1) 5 _Packed mud_ and ![cobblestone](https://github.com/user-attachments/assets/f2138576-59bf-4dae-a285-a4d4e8eda8d1) 3 _Cobblestone_, you can finally craft your ![adobe_furnace_front](https://github.com/user-attachments/assets/ed3bed33-e606-465b-8f8f-b3330ceb0c46) _Basic furnace_.
 ![basic_furnace](https://github.com/user-attachments/assets/4972a6d7-93b6-42eb-b231-fc6923506d80)
 ***
+
+## The next step
+In order to continue your journey, you must learn how to [alloy](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Your-first-alloy) materials to get harder ones.
+***
