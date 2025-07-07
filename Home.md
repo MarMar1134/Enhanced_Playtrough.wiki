@@ -4,6 +4,7 @@ Welcome to the _**Enhanced Playthrough Wiki**_! Here, you will discover all the 
 ## First steps
 * [The start of the journey](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/The-start-of-the-journey)
 * [Getting a Basic furnace](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Getting-a-Basic-furnace)
+* [Your first alloy](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Your-first-alloy)
 ***
 
 ## New Mecanics
