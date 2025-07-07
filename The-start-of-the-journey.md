@@ -22,3 +22,7 @@ First, you need to find any plant that lets you craft ![vegetable_fibber](https:
 ## Crafting the stone pickaxe
 The ![stone_pickaxe](https://github.com/user-attachments/assets/2ec8350f-b28e-4940-9225-e00f2158b40c) _Stone pickaxe_ is made with ![cobble](https://github.com/user-attachments/assets/2b776970-ca43-43e5-a88c-ce423d2d08dd) 3 _Cobble_ pieces, ![vegetable_fibber](https://github.com/user-attachments/assets/366de143-7b9f-40c2-b539-7b16fe34c9ca) 1 _Vegetable fiber_ and ![stick](https://github.com/user-attachments/assets/c420da6e-fb0e-4c35-ac48-86c31fa4f65a) 2 _Sticks_, on the following order:
 ![stone_pickaxe](https://github.com/user-attachments/assets/d7764952-d8c3-49d5-988a-59a241607a77)
+***
+
+## The next step
+In order to continue your journey, you will need a [Basic furnace](https://github.com/MarMar1134/Enhanced_Playtrough/wiki/Getting-a-Basic-furnace).
