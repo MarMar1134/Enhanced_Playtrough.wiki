@@ -9,7 +9,9 @@ Now, let´s start with the trees.
 > ## _Apple tree and green apple tree_
 _Apple trees_ tries to add more realism to the game, since _oak_ doesn´t gives you _**Apples**_ in real life. That´s why the **_Apple_** drop has been removed from the **_Oak Leaves_** and is now exclusive to the _**Apple leaves**_. These trees usually are generated on _Oak forests_, all along with _Oak_ (duh) and _Birch_.
 
-![apple_tree](https://github.com/user-attachments/assets/478e656a-648f-4d2a-b45b-924ad0b839d8)
+
+<img width="1280" height="720" alt="apple_tree" src="https://github.com/user-attachments/assets/60951fa1-b8b1-499a-894c-46faf8596a0f" />
+
 _**An apple tree on the forest**_
 
 _Green apple trees_, on the other side, are an hybrid tree in real life, so they doesn´t generate naturally on the overworld. **_Green apple saplings_** can be adquired to the Wandering trader (finally a unique trade, by the way).
@@ -21,10 +23,10 @@ _**A "totally natural" green apple tree on the plains**_
 
 > ## _Lemon tree and Lime tree_
 _**Lemon**_ and _**Lime**_ are like cousins, but instead lemon is an hybrid of lime with **_Orange_** (a very strange family, if you ask me). Anyway, they both are generated on Birch forests.
-![lemon_tree](https://github.com/user-attachments/assets/c539a3a6-9029-4f58-b050-06d255d97b35)
+<img width="1280" height="720" alt="lemon_tree" src="https://github.com/user-attachments/assets/08a64edc-176e-49ff-8da5-1f6aaed6cf3f" />
 _**A lemon tree, acid as you like**_
 
-![lime_tree](https://github.com/user-attachments/assets/5902673b-e502-4d9e-8109-40e6b711c086)
+<img width="1280" height="720" alt="lime_tree" src="https://github.com/user-attachments/assets/13c8fd2d-e41b-4840-8e87-89a1103c0e8b" />
 _**A lime tree, with a sheep by his side**_
 
 Lemon leaves gives **_lemons_** and _**lemon saplings**_, and Lime leaves gives **_Limes_** and _**lime saplings**_ (who could have guessed that). Also, they both gives the _**lemon wood set**_ (name is subject of changes).
@@ -32,7 +34,7 @@ Lemon leaves gives **_lemons_** and _**lemon saplings**_, and Lime leaves gives 
 > ## _Orange tree_
 _Orange tree_, as sweet as she is, is generated on _Flower forests_, giving authenticity to the biome (if it needed more) and the tree.
 
-![orange_tree](https://github.com/user-attachments/assets/71013571-3a38-465b-9c46-172976529027)
+<img width="1280" height="720" alt="orange_tree" src="https://github.com/user-attachments/assets/edd7a47e-dcd1-4669-95f4-bd031df2eb66" />
 _**An orange tree with her flower friends**_
 
 As usual, _**Orange leaves**_ drops _**oranges**_ and **_orange saplings_** and the tree itself gives the _**orange wood set**_.
